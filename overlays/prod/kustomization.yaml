@@ -5,15 +5,12 @@ resources:
   - ../../base
 images:
   - name: production-config-demo
-    newTag: lab-bea92c6138734a326c2b
+    newTag: lab-0dee9c402dc286ec4c68
 configMapGenerator:
   - name: demo-bootstrap
     literals:
       - JAVA_TOOL_OPTIONS=-Xmx256m
-      # At phase 03 the prod overlay still uses the application's bundled policy.
-      - SPRING_PROFILES_ACTIVE=prod
+      - SPRING_PROFILES_ACTIVE=baseline
       - DEMO_DB_URL=jdbc:postgresql://postgres.platform.svc.cluster.local:5432/configlab
       - DEMO_DB_USER=configlab
       - DEMO_WIREMOCK_URL=http://wiremock.platform.svc.cluster.local:8080
-patches:
-  - path: bus-secret.yaml

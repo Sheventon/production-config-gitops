@@ -45,6 +45,11 @@ spec:
                 secretKeyRef:
                   name: business-db
                   key: password
+            - name: DEMO_OPERATOR_TOKEN
+              valueFrom:
+                secretKeyRef:
+                  name: operator-api
+                  key: password
             - name: POD_UID
               valueFrom:
                 fieldRef:
@@ -68,5 +73,5 @@ spec:
             timeoutSeconds: 2
             failureThreshold: 2
           resources:
-            requests: {cpu: 100m, memory: 256Mi}
+            requests: {cpu: 250m, memory: 384Mi}
             limits: {cpu: "1", memory: 512Mi}
