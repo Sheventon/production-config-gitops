@@ -9,7 +9,7 @@ images:
 configMapGenerator:
   - name: demo-bootstrap
     literals:
-      - JAVA_TOOL_OPTIONS=-Xmx512m
+      - JAVA_TOOL_OPTIONS=-Xmx256m
       - SPRING_PROFILES_ACTIVE=prod
       - DEMO_DB_URL=jdbc:postgresql://postgres.platform.svc.cluster.local:5432/configlab
       - DEMO_DB_USER=configlab
