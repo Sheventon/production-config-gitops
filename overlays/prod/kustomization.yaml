@@ -5,12 +5,15 @@ resources:
   - ../../base
 images:
   - name: production-config-demo
-    newTag: lab-be7acd968a5b711b7919
+    newTag: lab-de1f619023c203a9cd28
 configMapGenerator:
   - name: demo-bootstrap
     literals:
       - JAVA_TOOL_OPTIONS=-Xmx256m
       - SPRING_PROFILES_ACTIVE=prod
+      - DEMO_DB_POOL_SIZE=4
+      - DEMO_REPORT_BATCH_SIZE=1000
+      - DEMO_REPORT_INTERVAL=100ms
       - SPRING_CLOUD_CONFIG_REQUEST_READ_TIMEOUT=15000
       - DEMO_DB_URL=jdbc:postgresql://postgres.platform.svc.cluster.local:5432/configlab
       - DEMO_DB_USER=configlab
