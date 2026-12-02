@@ -5,7 +5,7 @@ resources:
   - ../../base
 images:
   - name: production-config-demo
-    newTag: lab-ec29e0b2cd18962e82a4
+    newTag: lab-be7acd968a5b711b7919
 configMapGenerator:
   - name: demo-bootstrap
     literals:
