@@ -6,7 +6,7 @@ resources:
 images:
   - name: production-config-demo
     newName: localhost:25001/production-config-demo
-    digest: sha256:763428d751306fc3e2de70f6b4afbd41e0d1ddaad7c49e496b6e9faae8a890fd
+    digest: sha256:3a38e623a96bd4d495f5f637073180b36d33adfdc91accd2e4ada6fed0961731
 configMapGenerator:
   - name: demo-bootstrap
     literals:
