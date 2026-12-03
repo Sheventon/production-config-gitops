@@ -5,7 +5,8 @@ resources:
   - ../../base
 images:
   - name: production-config-demo
-    newTag: lab-de1f619023c203a9cd28
+    newName: localhost:25001/production-config-demo
+    digest: sha256:763428d751306fc3e2de70f6b4afbd41e0d1ddaad7c49e496b6e9faae8a890fd
 configMapGenerator:
   - name: demo-bootstrap
     literals:
