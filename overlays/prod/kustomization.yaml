@@ -9,7 +9,7 @@ images:
 configMapGenerator:
   - name: demo-bootstrap
     literals:
-      - JAVA_TOOL_OPTIONS=-Xmx256m
+      - JAVA_TOOL_OPTIONS=-Xmx512m
       - SPRING_PROFILES_ACTIVE=prod
       - DEMO_DB_POOL_SIZE=4
       - DEMO_REPORT_BATCH_SIZE=1000
